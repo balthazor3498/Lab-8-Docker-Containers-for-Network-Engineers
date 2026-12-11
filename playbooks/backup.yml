@@ -1,0 +1,16 @@
+---
+- name: Backup Running Configs
+  hosts: "{{ target_hosts | default('iosxe') }}"
+  gather_facts: no
+  tasks:
+    - name: Send Command - 'show running-config'
+      cisco.ios.ios_command:
+        commands:
+          - show running-config
+      register: config_output
+
+    - name: copy running-config to /app/data/backups
+      ansible.builtin.copy:
+        content: "{{ config_output.stdout[0] }}"
+        dest: "/app/data/backups/{{ inventory_hostname }}_running_config.txt"
+      delegate_to: localhost

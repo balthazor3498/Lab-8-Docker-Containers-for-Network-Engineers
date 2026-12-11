@@ -1,0 +1,95 @@
+LAB8_START
+[STEP 2] Dev Container Started
+ANSIBLE_ASSETS_OK
+WEBHOOKS_OK
+DOCKERFILE_OK
+BUILD_OK
+RUN_OK
+HEALTH_OK
+INFO:root:LAB6_START
+INFO:root:[STEP 2] Dev Container Started
+INFO:root:PKG_OK: fastapi
+INFO:root:PKG_OK: uvicorn
+INFO:root:PKG_OK: requests
+INFO:root:PKG_OK: netmiko
+INFO:root:PKG_OK: ncclient
+INFO:root:PKG_OK: xmltodict
+INFO:root:PKG_OK: pydantic
+INFO:root:SERVER_STARTED
+INFO:root:SECURITY_VALIDATION=PASS
+INFO:root:WEBHOOK_RECEIVED=/joke
+INFO:root:JOKE_API_CALLED
+INFO:root:RAW_SAVED=joke.json
+INFO:root:SECURITY_VALIDATION=PASS
+INFO:root:WEBHOOK_RECEIVED=/backup/ansible
+INFO:root:BACKUP_CALLED
+INFO:root:ERROR_FAILED: /usr/local/lib/python3.11/site-packages/ansible/_internal/_ssh/_ssh_agent.py:18: CryptographyDeprecationWarning: DSA is deprecated and support will be removed in a future release. Use a more modern signature algorithm.
+  from cryptography.hazmat.primitives.asymmetric.dsa import (
+
+INFO:root:LAB6_START
+INFO:root:[STEP 2] Dev Container Started
+INFO:root:PKG_OK: fastapi
+INFO:root:PKG_OK: uvicorn
+INFO:root:PKG_OK: requests
+INFO:root:PKG_OK: netmiko
+INFO:root:PKG_OK: ncclient
+INFO:root:PKG_OK: xmltodict
+INFO:root:PKG_OK: pydantic
+INFO:root:SERVER_STARTED
+INFO:root:SECURITY_VALIDATION=PASS
+INFO:root:WEBHOOK_RECEIVED=/backup/ansible
+INFO:root:BACKUP_CALLED
+INFO:root:ERROR_FAILED: /usr/local/lib/python3.11/site-packages/ansible/_internal/_ssh/_ssh_agent.py:18: CryptographyDeprecationWarning: DSA is deprecated and support will be removed in a future release. Use a more modern signature algorithm.
+  from cryptography.hazmat.primitives.asymmetric.dsa import (
+
+INFO:root:SECURITY_VALIDATION=PASS
+INFO:root:WEBHOOK_RECEIVED=/backup/ansible
+INFO:root:BACKUP_CALLED
+INFO:root:ERROR_FAILED: /usr/local/lib/python3.11/site-packages/ansible/_internal/_ssh/_ssh_agent.py:18: CryptographyDeprecationWarning: DSA is deprecated and support will be removed in a future release. Use a more modern signature algorithm.
+  from cryptography.hazmat.primitives.asymmetric.dsa import (
+
+INFO:root:LAB6_START
+INFO:root:[STEP 2] Dev Container Started
+INFO:root:PKG_OK: fastapi
+INFO:root:PKG_OK: uvicorn
+INFO:root:PKG_OK: requests
+INFO:root:PKG_OK: netmiko
+INFO:root:PKG_OK: ncclient
+INFO:root:PKG_OK: xmltodict
+INFO:root:PKG_OK: pydantic
+INFO:root:SERVER_STARTED
+INFO:root:SECURITY_VALIDATION=PASS
+INFO:root:WEBHOOK_RECEIVED=/backup/ansible
+INFO:root:BACKUP_CALLED
+INFO:root:ERROR_FAILED: /usr/local/lib/python3.11/site-packages/ansible/_internal/_ssh/_ssh_agent.py:18: CryptographyDeprecationWarning: DSA is deprecated and support will be removed in a future release. Use a more modern signature algorithm.
+  from cryptography.hazmat.primitives.asymmetric.dsa import (
+
+INFO:root:SECURITY_VALIDATION=PASS
+INFO:root:WEBHOOK_RECEIVED=/backup/ansible
+INFO:root:BACKUP_CALLED
+INFO:root:ERROR_FAILED: /usr/local/lib/python3.11/site-packages/ansible/_internal/_ssh/_ssh_agent.py:18: CryptographyDeprecationWarning: DSA is deprecated and support will be removed in a future release. Use a more modern signature algorithm.
+  from cryptography.hazmat.primitives.asymmetric.dsa import (
+
+INFO:root:SECURITY_VALIDATION=PASS
+INFO:root:WEBHOOK_RECEIVED=/backup/ansible
+INFO:root:BACKUP_CALLED
+INFO:root:ERROR_FAILED: /usr/local/lib/python3.11/site-packages/ansible/_internal/_ssh/_ssh_agent.py:18: CryptographyDeprecationWarning: DSA is deprecated and support will be removed in a future release. Use a more modern signature algorithm.
+  from cryptography.hazmat.primitives.asymmetric.dsa import (
+
+INFO:root:SECURITY_VALIDATION=PASS
+INFO:root:WEBHOOK_RECEIVED=/backup/ansible
+INFO:root:BACKUP_CALLED
+INFO:root:ERROR_FAILED: /usr/local/lib/python3.11/site-packages/ansible/_internal/_ssh/_ssh_agent.py:18: CryptographyDeprecationWarning: DSA is deprecated and support will be removed in a future release. Use a more modern signature algorithm.
+  from cryptography.hazmat.primitives.asymmetric.dsa import (
+
+INFO:root:SECURITY_VALIDATION=PASS
+INFO:root:WEBHOOK_RECEIVED=/backup/ansible
+INFO:root:BACKUP_CALLED
+INFO:root:ERROR_FAILED: /usr/local/lib/python3.11/site-packages/ansible/_internal/_ssh/_ssh_agent.py:18: CryptographyDeprecationWarning: DSA is deprecated and support will be removed in a future release. Use a more modern signature algorithm.
+  from cryptography.hazmat.primitives.asymmetric.dsa import (
+
+INFO:root:LAB6_END
+INFO:root:BACKUP_OK
+INFO:root:BACKUP_FILES_SAVED
+INFO:root:LAB8_END
+
